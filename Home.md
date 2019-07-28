@@ -12,13 +12,12 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [x] load .mat file into python
 - [ ] create NWB file
   - [x] create GUI for user to input general experiment metadata before running file conversion
-  - [ ] insert user input data from GUI into nwb file
+  - [x] insert user input data from GUI into nwb file
   - [ ] create README with GUI photo
   - [ ] conversion options:
     - [ ] GUI
     - [ ] single .mat file
     - [ ] batch convert .mat files
-  - [ ] integrate contents from GUI into NWB file
   - [x] trial information
   - [x] virtual position data
   - [x] physical position data
