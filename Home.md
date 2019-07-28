@@ -47,7 +47,7 @@ Build a custom MATLAB interface that allows you to load NWB:N files directly int
     - [ ] trial
     - [ ] trial_gain
     - [ ] trial contrast
-  - [ ] Make a wrapper function that will check [filetype](https://github.com/bendichter/spikes/blob/master/analysis/lfpBandPower.m) (.dat or .nwb) and if:
+  - [ ] Make a wrapper function that will check filetype of lfpFilename in [memmapfile](https://github.com/bendichter/spikes/blob/master/analysis/lfpBandPower.m) (.dat or .nwb) and if:
     - [ ] .dat - continue loading data into mmf variable as orginally done
     - [ ] .nwb - use hdf5's memmap capabilities to lazy-read data from .nwb into mmf variable
 
