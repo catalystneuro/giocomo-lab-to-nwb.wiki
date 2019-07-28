@@ -12,6 +12,11 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [x] load .mat file into python
 - [ ] create NWB file
   - [x] create GUI for user to input general experiment metadata before running file conversion
+  - [ ] create README with GUI photo
+  - [ ] conversion options:
+    - [ ] GUI
+    - [ ] single .mat file
+    - [ ] batch convert .mat files
   - [ ] integrate contents from GUI into NWB file
   - [x] trial information
   - [x] virtual position data
@@ -34,25 +39,17 @@ NWB:N integration will be accomplished by building a custom python program to co
 ## Part Two
 Build a custom MATLAB interface that allows you to load NWB:N files directly into Spikes. Spikes will load NWB:N files into the same in-memory objects as the lab currently uses. This will allow the lab to analyze NWB:N files with the same workflow that they currently use. We will attempt to work with the spikes development team to incorporate this tool directly into their repository and demonstrate usage of these tools on NWB:N data.
 - [ ] obtain sample code of how Giocomo lab uses their standard .mat file with Spikes. Spikes documentation leads me to believe it takes .npy files, so I would like to see what the Giocomo lab does to work in their synchronized .mat file into Spikes.
-- [ ] what does it mean to load NWB:N files into Spikes?
-  - [ ] convert NWB file back into the .mat file format the lab uses?
-  - [ ] make a cheatsheet for the lab to show how they can access the data they need using NWB notation and then use that in Spikes
-  - [ ] remake all the Spikes functions with NWB 
-  - [ ] how would each of these options scale as Spikes grows?
-- [ ] identify which Spikes functions would make sense to create wrap-around functions using MatNWB (or are we completely re-writing for NWB?). (There are at least 60 functions spanning preprocessing, analysis, and visualization.  Not all of the functions will make sense with the data were given to put into NWB).
-- [ ] import NWB file into MATLAB
-- [ ] preprocessing functions
-  - [ ] plan method for creating MatNWB wrapper for function
-  - [ ] write wrapper
-  - [ ] validate wrapper
-- [ ] analysis functions
-  - [ ] plan method for creating MatNWB wrapper for function
-  - [ ] write wrapper
-  - [ ] validate wrapper
-- [ ] visualization functions
-  - [ ] plan method for creating MatNWB wrapper for function
-  - [ ] write wrapper
-  - [ ] validate wrapper
+- [ ] Load .nwb file into spikes
+  - [ ] Read .nwb into MATLAB and convert back into the variables in the workspace that are read by spikes:
+    - [ ] lickt, lickx
+    - [ ] post, posx
+    - [ ] sp
+    - [ ] trial
+    - [ ] trial_gain
+    - [ ] trial contrast
+  - [ ] Make a wrapper function that will check [filetype](https://github.com/bendichter/spikes/blob/master/analysis/lfpBandPower.m) (.dat or .nwb) and if:
+    - [ ] .dat - continue loading data into mmf variable as orginally done
+    - [ ] .nwb - use hdf5's memmap capabilities to lazy-read data from .nwb into mmf variable
 
 ## Part Three
 Create a PR for matnwb [here](https://github.com/NeurodataWithoutBorders/matnwb/tree/master/%2Bcontrib) adding conversion tools for SpikeGLX.
