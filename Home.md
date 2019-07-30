@@ -23,11 +23,11 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [x] physical position data
   - [ ] electrode information
     - [x] initial electrode information from .mat file
-    - [ ] update x and y coordinates with surgical implant location
+    - [x] ~~update x and y coordinates with surgical implant location~~ They do not have ABA coordinates, only stereotaxic coordiantes.
   - [x] lick information
-  - [ ] Units table for manually-adjusted units (clusters)
+  - [x] Units table for manually-adjusted units (clusters)
     - [x] initial cluster information from .mat file
-    - [ ] go through updates on [change dims for Units waveform #1008](https://github.com/NeurodataWithoutBorders/pynwb/pull/1008) 
+    - [x] go through updates on [change dims for Units waveform #1008](https://github.com/NeurodataWithoutBorders/pynwb/pull/1008), verified that waveform_mean dimensions are correct
   - [x] Units table for automatically-sorted units (spike_templates)
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
