@@ -13,9 +13,9 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [ ] create NWB file
   - [x] create GUI for user to input general experiment metadata before running file conversion
   - [ ] update GUI code
-    - [ ] datetimes need to be in ISO 8601. pynwb can convert it for you if you input a datetime object. A string field won't work. You'll need to use something like https://pypi.org/project/tkcalendar/.
-    - [ ] create definition for each function
-    - [ ] unpackage results of tuple into variables in conversion.py
+    - [ ] datetimes need to be in ISO 8601. pynwb can convert it for you if you input a datetime object. A string field won't work. Use something like https://pypi.org/project/tkcalendar/.
+    - [ ] use a numpy docstring to document each function
+    - [ ] unpack results of tuple into variables in conversion.py by doing convert(*button_run_output_tuple)
   - [x] insert user input data from GUI into nwb file
   - [ ] create README with GUI photo
   - [ ] conversion options:
