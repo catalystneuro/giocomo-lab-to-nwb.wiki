@@ -24,6 +24,7 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] electrode information
     - [x] initial electrode information from .mat file
     - [x] ~~update x and y coordinates with surgical implant location~~ They do not have ABA coordinates, only stereotaxic coordiantes.
+    - [x] add another column for electrode location on the probe ("relativex" and "relativey")
   - [x] lick information
   - [x] Units table for manually-adjusted units (clusters)
     - [x] initial cluster information from .mat file
