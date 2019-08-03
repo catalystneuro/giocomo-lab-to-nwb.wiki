@@ -39,6 +39,7 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] validate NWB file
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
+- [ ] documentation / docstrings
 - [ ] update [Jupyter widget](https://github.com/NeurodataWithoutBorders/nwb-jupyter-widgets) for visualizing spikes vs time by using [spikewidgets](https://github.com/SpikeInterface/spikewidgets)
 
 ## Part Two
