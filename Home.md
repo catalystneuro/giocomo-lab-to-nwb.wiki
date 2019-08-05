@@ -61,7 +61,7 @@ Build a custom MATLAB interface that allows you to load NWB:N files directly int
 We will report our progress in an in-person lab visit where we present our progress to the point-person as well as other interested stake-holders in the lab. We will solicit feedback from the lab, and ensure that our progress is in line with the expectations and goals of the lab. We will provide the slides from this presentation to the Simons Foundation.
  - [x] plan meeting day
  - [x] book flight
- - [ ] book hotel
+ - [x] book [hotel](https://www.expedia.com/Best-Western-Plus-Riviera.h27503.Hotel-Information?)
  - [ ] create presentation
 
 ## Part Three
