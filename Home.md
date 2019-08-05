@@ -65,11 +65,12 @@ We will report our progress in an in-person lab visit where we present our progr
  - [ ] create presentation
 
 ## Part Three
-Build a MATLAB programmatic interface that writes the binary outputs of spikeGLX into the NWB:N file. Due to the size of the acquired data, we will not be able to hold the entire dataset in memory, so this will require us to build a mechanism within the MatNWB API to write data in chunks. This mechanism does not currently exist in MATLAB, and building this mechanism will take extra time, so we are not able to guarantee the completion of this component within the scope of this pilot project. This aim requires access to an example spikeGLX acquisition dataset.
- - [ ] Create a PR for matnwb [here](https://github.com/NeurodataWithoutBorders/matnwb/tree/master/%2Bcontrib) adding conversion tools for SpikeGLX.
+Build a python programmatic interface that writes the binary outputs of spikeGLX into the NWB:N file. Due to the size of the acquired data, we will not be able to hold the entire dataset in memory, so this will require us to build a mechanism within the MatNWB API to write data in chunks. This mechanism does not currently exist in MATLAB, and building this mechanism will take extra time, so we are not able to guarantee the completion of this component within the scope of this pilot project. This aim requires access to an example spikeGLX acquisition dataset.
+  - [ ] Try using SpikeInterface tools here https://github.com/SpikeInterface/spikeextractors/blob/master/spikeextractors/extractors/spikeglxrecordingextractor/spikeglxrecordingextractor.py
   - [ ] Convert voltage series recordings
-  - [ ] add test
-  - [ ] add demo
+  - [ ] make PR to https://github.com/NeurodataWithoutBorders/nwbn-conversion-tools demonstrating the use of this tool
+    - [ ] add test
+    - [ ] add demo
 
 ## Wrapping up
 Using this feedback, we will finish building conversion program in Matlab, creating and publicly releasing any necessary NWB extensions. We will provide the lab with a tutorial showing them how to use this program and extensions. The program will be used to convert one example dataset to NWB:N. We will also discuss any final adjustments and any potential future projects with the lab. We will also provide the slides from this presentation to the Simons Foundation.
