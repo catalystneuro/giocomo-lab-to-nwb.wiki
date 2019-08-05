@@ -12,7 +12,7 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [x] load .mat file into python
 - [ ] create NWB file
   - [x] create GUI for user to input general experiment metadata before running file conversion
-  - [ ] update GUI code
+  - [x] update GUI code
     - [x] datetimes need to be in ISO 8601. pynwb can convert it for you if you input a datetime object. A string field won't work. Use something like https://pypi.org/project/tkcalendar/.
     - [x] use a numpy docstring for `def convert`
     - [x] unpack results of tuple into variables in conversion.py by doing convert(*button_run_output_tuple)
