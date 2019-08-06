@@ -18,10 +18,10 @@ NWB:N integration will be accomplished by building a custom python program to co
     - [x] unpack results of tuple into variables in conversion.py by doing convert(*button_run_output_tuple)
   - [x] insert user input data from GUI into nwb file
   - [ ] create README with GUI photo
-  - [ ] conversion options:
+  - [x] conversion options:
     - [x] GUI
-    - [ ] single .mat file
-    - [ ] batch convert .mat files
+    - [x] single .mat file
+    - [x] batch convert .mat files
   - [x] trial information
   - [x] virtual position data
   - [x] physical position data
