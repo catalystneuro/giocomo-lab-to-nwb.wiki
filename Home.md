@@ -37,6 +37,8 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
   - [ ] validate NWB file
+    - [x] create .nwb file and upload to drive/giocomo/data folder
+    - [ ] load .nwb file into MATLAB
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
 - [ ] documentation / docstrings
