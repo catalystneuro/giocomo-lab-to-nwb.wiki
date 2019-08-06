@@ -43,6 +43,7 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [ ] add metadata documentation to wiki
 - [ ] documentation / docstrings
 - [ ] update [Jupyter widget](https://github.com/NeurodataWithoutBorders/nwb-jupyter-widgets) for visualizing spikes vs time by using [spikewidgets](https://github.com/SpikeInterface/spikewidgets)
+    - [ ] rasterswidget.py
 
 ## Part Two
 Build a custom MATLAB interface that allows you to load NWB:N files directly into Spikes. Spikes will load NWB:N files into the same in-memory objects as the lab currently uses. This will allow the lab to analyze NWB:N files with the same workflow that they currently use. We will attempt to work with the spikes development team to incorporate this tool directly into their repository and demonstrate usage of these tools on NWB:N data.
