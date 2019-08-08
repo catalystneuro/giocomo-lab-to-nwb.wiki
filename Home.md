@@ -67,6 +67,7 @@ We will report our progress in an in-person lab visit where we present our progr
  - [x] book flight
  - [x] book [hotel](https://www.expedia.com/Best-Western-Plus-Riviera.h27503.Hotel-Information?)
  - [ ] create presentation
+    - [ ] create a slide with a diagram showing how we plan to use the spikeextractor tool to convert data into NWB and to interface NWB with a number of different spike sorting tools
 
 ## Part Three
 Build a python programmatic interface that writes the binary outputs of spikeGLX into the NWB:N file. Due to the size of the acquired data, we will not be able to hold the entire dataset in memory, so this will require us to build a mechanism within the MatNWB API to write data in chunks. This mechanism does not currently exist in MATLAB, and building this mechanism will take extra time, so we are not able to guarantee the completion of this component within the scope of this pilot project. This aim requires access to an example spikeGLX acquisition dataset.
