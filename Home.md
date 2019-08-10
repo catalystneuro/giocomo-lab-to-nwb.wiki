@@ -45,9 +45,7 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
 - [ ] documentation / docstrings
-- [ ] update [Jupyter widget](https://github.com/NeurodataWithoutBorders/nwb-jupyter-widgets) for visualizing spikes vs time by using [spikewidgets](https://github.com/SpikeInterface/spikewidgets)
-    - [ ] rasterswidget.py which requires a SortingExtractor object
-    - [ ] create a PR for SpikeInterface that creates an NWBSortingExtractor class in nwbextractors.py
+- [ ] update [Jupyter widget](https://github.com/NeurodataWithoutBorders/nwb-jupyter-widgets) for visualizing spikes vs time 
 
 ## Part Two
 Build a custom MATLAB interface that allows you to load NWB:N files directly into Spikes. Spikes will load NWB:N files into the same in-memory objects as the lab currently uses. This will allow the lab to analyze NWB:N files with the same workflow that they currently use. We will attempt to work with the spikes development team to incorporate this tool directly into their repository and demonstrate usage of these tools on NWB:N data.
@@ -76,6 +74,7 @@ We will report our progress in an in-person lab visit where we present our progr
 Build a python programmatic interface that writes the binary outputs of spikeGLX into the NWB:N file. Due to the size of the acquired data, we will not be able to hold the entire dataset in memory, so this will require us to build a mechanism within the MatNWB API to write data in chunks. This mechanism does not currently exist in MATLAB, and building this mechanism will take extra time, so we are not able to guarantee the completion of this component within the scope of this pilot project. This aim requires access to an example spikeGLX acquisition dataset.
   - [ ] Use SpikeInterface tools here https://github.com/SpikeInterface/spikeextractors/blob/master/spikeextractors/extractors/spikeglxrecordingextractor/spikeglxrecordingextractor.py
     - [ ] [NwbSortingExtractor with write_sorting method](https://github.com/ben-dichter-consulting/spikeextractors/pull/1)
+    - [ ] dig into the SpikeInterface/spikeextractor library as a tool for converting datasets to NWB. We have a branch here https://github.com/ben-dichter-consulting/spikeextractors/tree/nwb where we are working on robust support for NWB:N 2.0. Luiz was able to put together a notebook to convert from SpikeGLX format to NWB:N 2.0. It's not 100% perfect yet but it's almost there.
   - [ ] Convert voltage series recordings
   - [ ] make PR to https://github.com/NeurodataWithoutBorders/nwbn-conversion-tools demonstrating the use of this tool
     - [ ] add test
