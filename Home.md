@@ -36,6 +36,9 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [x] Units table for automatically-sorted units (spike_templates)
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
+  - [ ] make corrections
+    - [ ] for the position timeseries objects and for any timeseries with a constant sampling rate, use rate and starting_time instead of timestamps
+    - [ ] the ProcessingModule that holds TemplateUnits should be named 'ecephys'
   - [ ] validate NWB file
     - [x] create .nwb file and upload to drive/giocomo/data folder
     - [ ] load .nwb file into MATLAB
