@@ -36,16 +36,16 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [x] Units table for automatically-sorted units (spike_templates)
   - [ ] insert whitening matrix into NWB file
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
-  - [ ] make corrections
-    - [ ] for the position timeseries objects and for any timeseries with a constant sampling rate, use rate and starting_time instead of timestamps
-    - [ ] the ProcessingModule that holds TemplateUnits should be named 'ecephys'
+  - [x] make corrections
+    - [x] for the position timeseries objects and for any timeseries with a constant sampling rate, use rate and starting_time instead of timestamps
+    - [x] the ProcessingModule that holds TemplateUnits should be named 'ecephys'
   - [ ] validate NWB file
     - [x] create .nwb file and upload to drive/giocomo/data folder
     - [ ] load .nwb file into MATLAB
 - [ ] create final version of metadata documentation
 - [ ] add metadata documentation to wiki
 - [ ] documentation / docstrings
-- [ ] update [Jupyter widget](https://github.com/ben-dichter-consulting/nwb-jupyter-widgets) for visualizing spikes vs time 
+- [x] update [Jupyter widget](https://github.com/ben-dichter-consulting/nwb-jupyter-widgets) for visualizing spikes vs time 
 - [ ] Add default values for def convert(), use dictionary instead of tuple and unpack with **
   - [ ] update interface_gui.py
   - [ ] update interface_runconfig.py
