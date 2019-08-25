@@ -38,7 +38,7 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
   - [x] make corrections
     - [x] for the position timeseries objects and for any timeseries with a constant sampling rate, use rate and starting_time instead of timestamps
-    - [ ] trial contrast being stored as vector, change to constant
+    - [x] trial contrast being stored as vector, change to constant
     - [x] the ProcessingModule that holds TemplateUnits should be named 'ecephys'
   - [ ] validate NWB file
     - [x] create .nwb file and upload to drive/giocomo/data folder
@@ -50,9 +50,9 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] make giocomo_vis_spec the default
   - [ ] add tabs in behavior for plotting the speed through maze
   - [ ] make unit's rasters color by depth
-- [ ] Add default values for def convert(), use dictionary instead of tuple and unpack with **
-  - [ ] update interface_gui.py
-  - [ ] update interface_runconfig.py
+- [x] Add default values for def convert(), use dictionary instead of tuple and unpack with **
+  - [x] update interface_gui.py
+  - [x] update interface_config.py
 
 
 ## Part Two
