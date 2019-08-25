@@ -38,6 +38,7 @@ NWB:N integration will be accomplished by building a custom python program to co
   - [ ] incorporate "tempScalingAmps" vector into Units table for automatically-sorted units 
   - [x] make corrections
     - [x] for the position timeseries objects and for any timeseries with a constant sampling rate, use rate and starting_time instead of timestamps
+    - [ ] trial contrast being stored as vector, change to constant
     - [x] the ProcessingModule that holds TemplateUnits should be named 'ecephys'
   - [ ] validate NWB file
     - [x] create .nwb file and upload to drive/giocomo/data folder
@@ -46,6 +47,9 @@ NWB:N integration will be accomplished by building a custom python program to co
 - [ ] add metadata documentation to wiki
 - [ ] documentation / docstrings
 - [x] update [Jupyter widget](https://github.com/ben-dichter-consulting/nwb-jupyter-widgets) for visualizing spikes vs time 
+  - [ ] make giocomo_vis_spec the default
+  - [ ] add tabs in behavior for plotting the speed through maze
+  - [ ] make unit's rasters color by depth
 - [ ] Add default values for def convert(), use dictionary instead of tuple and unpack with **
   - [ ] update interface_gui.py
   - [ ] update interface_runconfig.py
@@ -73,6 +77,10 @@ We will report our progress in an in-person lab visit where we present our progr
  - [x] book [hotel](https://www.expedia.com/Best-Western-Plus-Riviera.h27503.Hotel-Information?)
  - [ ] create presentation
     - [ ] create a slide with a diagram showing how we plan to use the spikeextractor tool to convert data into NWB and to interface NWB with a number of different spike sorting tools
+    - [ ] show ephys-vis 
+      - [ ] https://github.com/flatironinstitute/ephys-viz
+      - [ ] http://50.116.50.203:8080/
+      - [ ] include a link and go to the page and play the first widget new messages we don't need to show it with their data, just show them that there are vis tools coming online in the NWB ecosystem
 
 ## Part Three
 Build a python programmatic interface that writes the binary outputs of spikeGLX into the NWB:N file. Due to the size of the acquired data, we will not be able to hold the entire dataset in memory, so this will require us to build a mechanism within the MatNWB API to write data in chunks. This mechanism does not currently exist in MATLAB, and building this mechanism will take extra time, so we are not able to guarantee the completion of this component within the scope of this pilot project. This aim requires access to an example spikeGLX acquisition dataset.
